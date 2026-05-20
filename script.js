@@ -1,1 +1,1 @@
-console.log("Js team changed frontend");
+console.log("fronted is ready");
