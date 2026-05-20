@@ -1,1 +1,1 @@
-console.log("Hello world");
+console.log("python team changed grontend configuration");
